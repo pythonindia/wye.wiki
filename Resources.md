@@ -10,8 +10,7 @@ Basic
 
 Advance
 
-Machine Leanring
-
+[Machine Leanring](https://github.com/pfrcks/Machine-Learning-SKLearn)
 
 Django
 
