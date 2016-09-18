@@ -1,10 +1,12 @@
-Python2
+### Python2
+- Quick intro to getting started with Python - https://github.com/kracekumar/learnpythoninminutes. This is suitable for half/full day training where hands on is the first class citizen.
 
 Basic
 
 Advance
 
-Python3
+### Python3
+- Hands on material and guided themed exercise - https://github.com/kracekumar/kal/. Suitable for one or two day workshop.
 
 Basic
 
