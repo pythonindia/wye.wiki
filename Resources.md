@@ -7,6 +7,7 @@ Advance
 
 ### Python3
 - Hands on material and guided themed exercise - https://github.com/kracekumar/kal/. Suitable for one or two day workshop.
+- Ideal material for one day Python workshop with small exercises - https://goo.gl/jrlFsX
 
 Basic
 
