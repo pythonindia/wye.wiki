@@ -1,3 +1,5 @@
+Intro email
+----------------------------------------------------------------------------------------------------
 Intro for workshop at {{organisation_name}}, {{organisation_location}}
 Namaste 
 
@@ -12,6 +14,9 @@ Please feel free to take this discussion forward, preferably keeping contact@pyt
 Let’s work towards a great workshop !
 
 
+Request for Postal Email(Mainly used during pythonmonth)
+----------------------------------------------------------------------------------------------------
+
 Regarding details of postal address | PythonExpress
 Hello {{trainer_name}},
 
@@ -21,6 +26,9 @@ Regards,
 {{sender_name}}
 
 
+Remainder Email
+----------------------------------------------------------------------------------------------------
+
 Gentle reminder for PythonExpress workshop !!
 Namaste 
 
@@ -29,6 +37,10 @@ If there is any concern / query please feel free to reach out to PythonExpress t
 
 Let’s have a successful workshop!
 All the best!
+
+
+Feedback Email
+----------------------------------------------------------------------------------------------------
 
 
 Python Express Workshop Feedback {{organiser}} {{venue}}
