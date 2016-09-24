@@ -15,7 +15,7 @@ Advance
 
 [Machine Leanring](https://github.com/pfrcks/Machine-Learning-SKLearn)
 
-Django
+[Django](https://docs.djangoproject.com)
 
 Rest API
 
