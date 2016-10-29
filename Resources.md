@@ -1,7 +1,11 @@
 ### Python2
 - Quick intro to getting started with Python - https://github.com/kracekumar/learnpythoninminutes. This is suitable for half/full day training where hands on is the first class citizen.
+https://github.com/ChillarAnand/python-101
+https://python.swaroopch.com/
 
 Basic
+
+https://gist.github.com/pshirali/b11ab5bff8d79c472a6019221d30e7a3
 
 Advance
 
